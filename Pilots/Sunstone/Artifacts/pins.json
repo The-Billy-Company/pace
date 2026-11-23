@@ -1,0 +1,14 @@
+{
+  "charonVersion": "0.1.322 (9e193f0317dacc822cc864c1798b117c70dcf7df)",
+  "aeneasVersion": "aeneas nightly-2026.11.22-2e3d448",
+  "rustToolchain": "nightly-2026-09-17",
+  "leanToolchain": "leanprover/lean4:v4.36.0",
+  "aeneasCommit": "2e3d4488280bb8a95411db81019a7854a784861f",
+  "files": {
+    "aeneas": "281610f44380d04caca82f2c23d8875380284284ebbcf91a4358a641193cc282",
+    "charon": "3bca8040b22a3525e0bbc6f2931aa0243d7b884ca5539d2e0756269b00da2d3a",
+    "charon-driver": "9073f6a80c8201a1f4bf4fcda2f1c125c70e6015b216e8b9b558a06e5e7737fa",
+    "libs/libgmp.10.dylib": "736b9d031bbbed10d7beeab9b8f357459c16b903c19754eaae16300816faaca8",
+    "rust-toolchain": "60d242314032dfb524f52d9c31397a64dcf6697cdb20a08c29c004fef4059306"
+  }
+}

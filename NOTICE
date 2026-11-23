@@ -1,0 +1,12 @@
+Pace
+Copyright (c) 2026 The Billy Company, a Delaware corporation.
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The Sunstone character-reference source snapshot is copied without changes from
+The Billy Company's Leif source tree. Its provenance is recorded in the pilot
+manifest. Leif's own source is licensed under Apache-2.0; this package does not
+include the GPL-licensed Leif application or Chromium engine distribution.
+
+Pace depends on CSLib, Mathlib, and Aeneas. Those dependencies retain their own
+copyright notices and licenses and are not included in this source checkout.

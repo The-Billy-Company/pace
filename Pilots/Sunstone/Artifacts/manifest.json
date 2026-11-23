@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "subject": "sunstone_cost_pilot::charref::accumulate",
+  "origin": {
+    "repository": "bonvoyage",
+    "path": "sunstone/kernel/src/charref/mod.rs"
+  },
+  "costModel": "visited checked-u32 AST nodes: literal, read, comparison, addition, multiplication, branch, binding, return; LLBC copies/storage markers are normalized away and named compile-time constants become literals",
+  "files": {
+    "tools/sunstone.py": "4b7cfc9d33087ca1dded0e17b98bdbd94417812924691429b9a6136390f80720",
+    "Pilots/Sunstone/Source/Cargo.toml": "28cea5c7ab4a8cb9819d18497dc662246e79ac800e962cb463492edb8276c345",
+    "Pilots/Sunstone/Source/Cargo.lock": "ca29afef70bd872c4de31455fae8b61d408b7133671672394aae7b9470a9fb4e",
+    "Pilots/Sunstone/Source/src/lib.rs": "21cee01c7b62d2cf30a4af793a66b6e6b4c67f5ee3724e385f8505357310eaf5",
+    "Pilots/Sunstone/Source/src/charref.rs": "7776aab46879e98cda9c25c3987456cc4ad5c668307cb688a1c0e22efe994980",
+    "Pilots/Sunstone/Artifacts/sunstone_cost_pilot.llbc": "fa72c3dee20e0049453663a5f31d2d0289f25a46284300768ce71a76bb69fa06",
+    "Pilots/Sunstone/Artifacts/pins.json": "66fc48fbbfd342402e3bb4268d806e4d4a0a98f2b58f66cc4e6d63fc639a1c3d",
+    "Pace/Pilots/Sunstone/Program.lean": "9b25d6ff4f781af7550bc234d882caa32f911f94bbcc01764903acf31e7e06be",
+    "Pace/Pilots/Sunstone/Extracted/Funs.lean": "08a4e91caf487889ea259b21321505314107e931a4e813002c8793c4371308ca",
+    "Pace/Pilots/Sunstone/Extracted/Types.lean": "09a51651fead4a144086a1826633f2b40cc871d2bebd487285e1d74cc6b4aac8"
+  }
+}

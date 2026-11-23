@@ -1,0 +1,20 @@
+{
+  "exclude": [
+    {
+      "path": "Pilots/Sunstone/Source/src/charref.rs",
+      "reason": "Byte-identical Sunstone production snapshot pinned by the extraction manifest. The owning tools/sunstone.py --verify gate checks artifact identity."
+    },
+    {
+      "path": "Pilots/Sunstone/Source/src/lib.rs",
+      "reason": "Extraction wrapper pinned by the pilot artifact manifest. The owning tools/sunstone.py --verify gate checks artifact identity."
+    },
+    {
+      "path": "Pace/Pilots/Sunstone/Extracted/Types.lean",
+      "reason": "Aeneas output pinned by the extraction manifest; regenerate through the owning tool."
+    },
+    {
+      "path": "Pace/Pilots/Sunstone/Extracted/Funs.lean",
+      "reason": "Aeneas output pinned by the extraction manifest; regenerate through the owning tool."
+    }
+  ]
+}

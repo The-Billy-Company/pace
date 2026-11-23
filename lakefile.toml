@@ -1,0 +1,43 @@
+name = "pace"
+version = "0.1.0"
+defaultTargets = ["Pace"]
+testDriver = "PaceTests"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "cslib"
+git = "https://github.com/leanprover/cslib"
+rev = "22b39634cb3dc80d829683ad1f65c5680b722309"
+
+[[lean_lib]]
+name = "Pace"
+moreLeanArgs = ["--trust=0", "--threads=4"]
+
+[[lean_lib]]
+name = "PaceTooling"
+roots = ["Tooling.AuditSupport"]
+moreLeanArgs = ["--trust=0", "--threads=4"]
+
+[[lean_lib]]
+name = "PaceTests"
+roots = ["tests.Audit"]
+moreLeanArgs = ["--trust=0", "--threads=4"]
+
+[[lean_exe]]
+name = "paceAudit"
+root = "Tooling.Audit"
+needs = ["Pace"]
+
+[[lean_exe]]
+name = "paceDemo"
+root = "Tooling.Demo"
+needs = ["Pace"]
+
+[[require]]
+name = "aeneas"
+git = "https://github.com/AeneasVerif/aeneas.git"
+rev = "2e3d4488280bb8a95411db81019a7854a784861f"
+subDir = "backends/lean"
